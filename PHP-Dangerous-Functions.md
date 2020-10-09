@@ -1,5 +1,5 @@
 </a>PHP Dangerous Functions.</h1>
-<p>&lt;--------Acquire User supplied input------&gt;</p>
+<p>&lt;--------**Acquire User supplied input**------&gt;</p>
 <ul>
 <li>$_GET and $HTTP_GET_VARS //parameter submitted in query string Ex: $_GET['username']</li>
 <li>$_POST and $HTTP_POST_VARS //parameter submitted in request body string Ex: $_POST['username']</li>
@@ -9,7 +9,7 @@
 <li>$_SERVER['PHP_SELF'] //contains current executing page</li>
 <li>$_SESSION //store session value Ex: $_SESSION['username'] = $_POST['username']</li>
 </ul>
-<p>&lt;---------Command Exection-----------&gt;</p>
+<p>&lt;---------**Command Exection**-----------&gt;</p>
 <ul>
 <li>exec           - Returns last line of commands output</li>
 <li>passthru       - Passes commands output directly to the browser</li>
@@ -87,7 +87,44 @@ $file = require($path);</li>
 Ex: $input = $_POST['data'];    //a:3:{i:0;s:4:"Math";i:1;s:8:"Language";i:2;s:7:"Science";}<br>
 var c = unserialize($input);</li>
 </ul>
+
+<p>&lt;-------- **List of Functions which accept callbacks** -------&gt;</p>
+Function                     => Position of callback arguments
+<li>'ob_start'                   =>  0,</li>
+<li>'array_diff_uassoc'          => -1,</li>
+<li>'array_diff_ukey'            => -1,</li>
+<li>'array_filter'               =>  1,</li>
+<li>'array_intersect_uassoc'     => -1,</li>
+<li>'array_intersect_ukey'       => -1,</li>
+<li>'array_map'                  =>  0,</li>
+<li>'array_reduce'               =>  1,</li>
+<li>'array_udiff_assoc'          => -1,</li>
+<li>'array_udiff_uassoc'         => array(-1, -2),</li>
+<li>'array_udiff'                => -1,</li>
+<li>'array_uintersect_assoc'     => -1,</li>
+<li>'array_uintersect_uassoc'    => array(-1, -2),</li>
+<li>'array_uintersect'           => -1,</li>
+<li>'array_walk_recursive'       =>  1,</li>
+<li>'array_walk'                 =>  1,</li>
+<li>'assert_options'             =>  1,</li>
+<li>'uasort'                     =>  1,</li>
+<li>'uksort'                     =>  1,</li>
+<li>'usort'                      =>  1,</li>
+<li>'preg_replace_callback'      =>  1,</li>
+<li>'spl_autoload_register'      =>  0,</li>
+<li>'iterator_apply'             =>  1,</li>
+<li>'call_user_func'             =>  0,</li>
+<li>'call_user_func_array'       =>  0,</li>
+<li>'register_shutdown_function' =>  0,</li>
+<li>'register_tick_function'     =>  0,</li>
+<li>'set_error_handler'          =>  0,</li>
+<li>'set_exception_handler'      =>  0,</li>
+<li>'session_set_save_handler'   => array(0, 1, 2, 3, 4, 5),</li>
+<li>'sqlite_create_aggregate'    => array(2, 3),</li>
+<li>'sqlite_create_function'     =>  2,</li>
+
 <p>&lt;---------- Info function-------------------&gt;</p>
+
 <ul>
 <li>phpinfo()</li>
 </ul>
